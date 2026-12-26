@@ -1,0 +1,157 @@
+# S/4HANA FI ZCBO Guide - Why?
+
+> 부제: AI-Driven ZSAP CBO 가이드. SAP FI 컨설턴트와 현업 담당자를 위한 표준 밖 요구의 실무 가이드. 표준 설정과 표준 메뉴와 표준 프로세스로 끝나지 않는 요구를 CBO(Customer Bolt-On, 고객 개발 프로그램)로 개발하거나 인터페이스로 연동할 때, 개발 근거와 확장 방식과 승인 경계를 정하고 AI와 함께 spec 설계부터 개발과 MVP 테스트까지 가는 순서를 정리한다. 핵심 키워드: S/4HANA FI ZCBO, AI-Driven CBO, AI-Native CBO, 클린코어, spec 설계, 승인 경계, PG 정산 (SAP FI custom development, clean core, extensibility, approval boundary).
+
+- 위키독스 책: https://wikidocs.net/book/22774
+
+## 자주 묻는 질문으로 찾기
+
+- 표준으로 안 되는 요구는 왜 개발하는가? [00-01. 왜 개발하는가](https://wikidocs.net/525347)
+- 개발할지 말지는 어떤 순서로 판단하는가? [01-01. fit-to-standard와 클린코어](https://wikidocs.net/525349)
+- 요구는 FRICE로 어떻게 분류하는가? [01-02. FRICE로 요구를 분류하기](https://wikidocs.net/525350)
+- 퍼블릭과 PCE와 온프레미스는 확장 방식이 어떻게 다른가? [01-03. 에디션과 확장 방식](https://wikidocs.net/525351)
+- spec은 어떤 칸으로 쓰는가? [02-01. spec 템플릿 구성](https://wikidocs.net/525352)
+- AI와 함께 spec은 어떻게 쓰는가? [02-03. AI와 함께 spec 쓰기](https://wikidocs.net/525354)
+- 유효성 점검과 대체 룰과 user exit과 BAdI와 BTE 중 무엇을 고르는가? [02-05. 확장 지점 고르기](https://wikidocs.net/525356)
+- 법인카드 전표와 승인, 청구 대사는 어떻게 설계하는가? [04-03. 법인카드 전표 발행과 승인/청구 대사 CBO](https://wikidocs.net/525363)
+- 매입세금계산서 수취와 부가세 공제 판정은 어떻게 연계하는가? [04-04. 매입세금계산서 수취 연계와 부가세 공제 판정](https://wikidocs.net/525364)
+- PG 정산은 FI 전표와 대사로 어떻게 바꾸는가? [05-03. PG/이커머스 정산 설계](https://wikidocs.net/525374)
+- 자동 수금 반제는 어떻게 설계하는가? [05-05. 매출채권 자동 수금 반제 CBO](https://wikidocs.net/525376)
+- 펌뱅킹과 CMS 통합에서 자금승인은 어디서 갈리는가? [06-01. 펌뱅킹/CMS 통합과 자금승인](https://wikidocs.net/525384)
+- 자산 마스터 대량 생성과 자산대장은 어떻게 만드는가? [07-01. 자산 마스터 대량 생성과 자산대장 CBO](https://wikidocs.net/525389)
+- 리스회계 CBO는 무엇을 관리하는가? [07-05. 리스회계](https://wikidocs.net/525393)
+- 분개엔진은 어떤 키로 중복 전기를 막는가? [08-03. 분개엔진](https://wikidocs.net/525396)
+- 퍼블릭 재고 수불부는 어느 CDS 뷰에서 읽는가? [08-07. 퍼블릭 재고 수불부](https://wikidocs.net/525400)
+- 제조원가명세서는 수불부와 어떻게 이어지는가? [08-08. 제조원가명세서와 타계정 대체, 검증 데이터셋](https://wikidocs.net/525401)
+- SAP Query와 SQVI는 언제 쓰는가? [09-02. SAP Query로 마스터 조인 ALV 만들기](https://wikidocs.net/525409)
+- ZBDC와 데이터 전환은 어떻게 설계하는가? [09-05. ZBDC와 데이터 전환](https://wikidocs.net/525412)
+- 대량 마이그레이션은 나눈 묶음으로 어떻게 병렬 처리하는가? [09-06. 대량 병렬 백그라운드 마이그레이션](https://wikidocs.net/525413)
+- 취소 프로세스는 왜 먼저 설계하는가? [10-04. 취소 프로세스를 먼저 설계하라](https://wikidocs.net/525417)
+
+## 목차
+
+### 00장. 서문 - 표준의 경계에서
+
+- [00-01. 왜 개발하는가](https://wikidocs.net/525347)
+- [00-02. 이 책의 지도](https://wikidocs.net/525348)
+
+### 01장. 개발할까, 말까 - 판단의 장
+
+- [01-01. fit-to-standard와 클린코어](https://wikidocs.net/525349)
+- [01-02. FRICE로 요구를 분류하기](https://wikidocs.net/525350)
+- [01-03. 에디션과 확장 방식](https://wikidocs.net/525351)
+
+### 02장. spec 쓰는 법과 확장 지점 - 설계의 장
+
+- [02-01. spec 템플릿 구성](https://wikidocs.net/525352)
+- [02-02. 기술 수단 고르기](https://wikidocs.net/525353)
+- [02-03. AI와 함께 spec 쓰기](https://wikidocs.net/525354)
+- [02-04. 테스트와 MVP 검증](https://wikidocs.net/525355)
+- [02-05. 확장 지점 고르기](https://wikidocs.net/525356)
+
+### 03장. 조직/마스터 연계
+
+- [03-01. 조직정보 연계](https://wikidocs.net/525357)
+- [03-02. MDM 없이 기준정보 관리하기](https://wikidocs.net/525358)
+- [03-03. 마스터 대량 생성/목록 조회 CBO](https://wikidocs.net/525359)
+- [03-04. 글로벌 템플릿 확산과 롤아웃](https://wikidocs.net/525360)
+
+### 04장. 매입 연계 (P2P의 FI 접점)
+
+- [04-01. 구매관리 솔루션 연계](https://wikidocs.net/525361)
+- [04-02. e-Accounting 경비정산 연계](https://wikidocs.net/525362)
+- [04-03. 법인카드 전표 발행과 승인/청구 대사 CBO](https://wikidocs.net/525363)
+- [04-04. 매입세금계산서 수취 연계와 부가세 공제 판정](https://wikidocs.net/525364)
+- [04-05. 대금지급 확정과 지급 실행 통제](https://wikidocs.net/525365)
+- [04-06. WMS/MES 연계와 FI 접점](https://wikidocs.net/525366)
+- [04-07. 수입 부대비용 배부와 관세 환급](https://wikidocs.net/525367)
+- [04-08. 선급금 요청과 선급비용](https://wikidocs.net/525368)
+- [04-09. 송장 검증 예외와 지급보류 해제](https://wikidocs.net/525369)
+- [04-10. GR/IR 정리와 장기 미결 모니터링](https://wikidocs.net/525370)
+- [04-11. 공사 기성과 하도급 대금](https://wikidocs.net/525371)
+
+### 05장. 매출/수금 연계 (O2C의 FI 접점)
+
+- [05-01. 여신/담보/선수금 연계](https://wikidocs.net/525372)
+- [05-02. 전자세금계산서 발행 연계](https://wikidocs.net/525373)
+- [05-03. PG/이커머스 정산 설계](https://wikidocs.net/525374)
+- [05-04. 가상계좌/B2B 결제 연계](https://wikidocs.net/525375)
+- [05-05. 매출채권 자동 수금 반제 CBO](https://wikidocs.net/525376)
+- [05-06. OMS/물류 연계와 FI 접점](https://wikidocs.net/525377)
+- [05-07. 매출 자동분개](https://wikidocs.net/525378)
+- [05-08. 가수금과 미식별 입금](https://wikidocs.net/525379)
+- [05-09. 리베이트/소급할인 정산](https://wikidocs.net/525380)
+- [05-10. 반품/클레임과 환입 수정세금계산서](https://wikidocs.net/525381)
+- [05-11. 채권연령분석](https://wikidocs.net/525382)
+- [05-12. 수출 영세율과 로컬수출 증빙](https://wikidocs.net/525383)
+
+### 06장. 자금 연계 (TR)
+
+- [06-01. 펌뱅킹/CMS 통합과 자금승인](https://wikidocs.net/525384)
+- [06-02. 전자어음 연계](https://wikidocs.net/525385)
+- [06-03. 금융자산 연계](https://wikidocs.net/525386)
+- [06-04. 자금일보](https://wikidocs.net/525387)
+- [06-05. 현재가치할인차금 상각](https://wikidocs.net/525388)
+
+### 07장. 자산/리스 연계 (A2R)
+
+- [07-01. 자산 마스터 대량 생성과 자산대장 CBO](https://wikidocs.net/525389)
+- [07-02. 자산 실사 연계](https://wikidocs.net/525390)
+- [07-03. 감가상각 시부인](https://wikidocs.net/525391)
+- [07-04. 자산대장 리포트](https://wikidocs.net/525392)
+- [07-05. 리스회계](https://wikidocs.net/525393)
+
+### 08장. 결산/세무 연계 (R2R)
+
+- [08-01. 환율 자동 수신](https://wikidocs.net/525394)
+- [08-02. e-HR 인건비/퇴직급여 전표 연계](https://wikidocs.net/525395)
+- [08-03. 분개엔진](https://wikidocs.net/525396)
+- [08-04. WBS 원가대체 3단계](https://wikidocs.net/525397)
+- [08-05. 진행매출과 EBRR](https://wikidocs.net/525398)
+- [08-06. 내부회계관리 연계](https://wikidocs.net/525399)
+- [08-07. 퍼블릭 재고 수불부](https://wikidocs.net/525400)
+- [08-08. 제조원가명세서와 타계정 대체, 검증 데이터셋](https://wikidocs.net/525401)
+- [08-09. 수익성분석 연계와 FI 전표 속성](https://wikidocs.net/525402)
+- [08-10. 연결회계 솔루션 연계](https://wikidocs.net/525403)
+- [08-11. 공시/신고 확정본 패턴](https://wikidocs.net/525404)
+- [08-12. 현금흐름표 CBO](https://wikidocs.net/525405)
+- [08-13. 매입 증빙 확정과 홈택스 신고 파일 생성](https://wikidocs.net/525406)
+- [08-14. 전자결재 연계](https://wikidocs.net/525407)
+
+### 09장. 조회/대사/전환
+
+- [09-01. 리포트 CBO를 언제 만드나](https://wikidocs.net/525408)
+- [09-02. SAP Query로 마스터 조인 ALV 만들기](https://wikidocs.net/525409)
+- [09-03. 퍼블릭 CDS 조회와 대시보드 타일](https://wikidocs.net/525410)
+- [09-04. 대사/검증 프로그램](https://wikidocs.net/525411)
+- [09-05. ZBDC와 데이터 전환](https://wikidocs.net/525412)
+- [09-06. 대량 병렬 백그라운드 마이그레이션](https://wikidocs.net/525413)
+
+### 10장. 운영
+
+- [10-01. CBO 대장과 목록 문서 관리](https://wikidocs.net/525414)
+- [10-02. 권한/감사 추적과 spec 보안](https://wikidocs.net/525415)
+- [10-03. 인터페이스/배치 모니터링과 재처리](https://wikidocs.net/525416)
+- [10-04. 취소 프로세스를 먼저 설계하라](https://wikidocs.net/525417)
+- [10-05. 이관과 업그레이드 때 동작하지 않게 되는 CBO](https://wikidocs.net/525418)
+- [10-06. 소스에서 spec 역추출하기](https://wikidocs.net/525419)
+
+### 부록
+
+- [99-01. 부록 A spec 템플릿과 리뷰 체크리스트 - 복사해 쓰고, 넘기기 전에 거른다](https://wikidocs.net/525420)
+- [99-02. 부록 B 용어집 - 풀네임과 한 줄 정의](https://wikidocs.net/525421)
+- [99-03. 부록 C 출처/참고자료 모음 - 절별 참고자료의 중복 제거본](https://wikidocs.net/525422)
+- [99-04. 부록 D 테이블/CDS 뷰 매핑 - 조회 목적별로 어디서 출발하는가](https://wikidocs.net/525423)
+
+## 관련 자료
+
+- [1권 S/4HANA FI Configuring Guide - why?](https://wikidocs.net/book/21587): 설정(config)의 왜
+- [2권 S/4HANA FI Usermenu Guide - why?](https://wikidocs.net/book/21803): 실행 메뉴(usermenu)의 왜
+- [3권 SAP FI Project 일지 - 트러블슈팅 가이드](https://wikidocs.net/book/22102): 현장 트러블슈팅 일지
+- [4권 S/4HANA FI Process Guide - Why?](https://wikidocs.net/book/22335): 프로세스의 왜
+- [테크트리 SAP FI 컨설턴트 테크트리 가이드](https://wikidocs.net/book/21667): FI 컨설턴트 진입 지도
+- [SAP Configuring 비교 가이드 (config 사이트)](https://hunykang.github.io/sap-config-compare/): ECC, PCE, Public 설정 비교
+- [config 사이트 llms.txt](https://hunykang.github.io/sap-config-compare/llms.txt): 비교 가이드 사이트의 AI용 안내 파일
+- [SAP FI 컨설팅 스킬](https://github.com/hunykang/sap-fi-consulting-skill): Claude와 GPT가 읽는 FI 지식 스킬 (MIT)
+- [삽질초보 블로그](https://hksap.tistory.com/): SAP FI 실무 기록 블로그
+- [랜딩페이지 llms.txt](https://hunykang.github.io/llms.txt): 책과 자료 전체의 AI용 안내 파일
