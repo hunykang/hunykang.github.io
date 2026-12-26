@@ -1,0 +1,28 @@
+# SAP FI 컨설턴트 테크트리 가이드
+
+> SAP FI 컨설턴트가 되고 싶은 사람과 전환을 희망하는 사람을 위한 진입 지도. FI 컨설턴트란 무엇인가, 시장 진입, 진입 후 생존과 커리어 테크트리를 다룬다. 핵심 키워드: SAP FI 컨설턴트, 커리어, 테크트리, 시장 진입 (SAP FI consultant career, tech tree).
+
+- 위키독스 책: https://wikidocs.net/book/21667
+
+## 목차
+
+- [00. 목차](https://wikidocs.net/452248)
+- [00. 프롤로그: 두 개의 질문에서 시작된 책](https://wikidocs.net/452249)
+- [01. 제1장. FI 컨설턴트란 무엇인가](https://wikidocs.net/452250)
+- [02. 제2장. 시장 진입 하기 : 어떻게든 한발 넣기](https://wikidocs.net/452251)
+- [03. 제3장. 시장 진입 후: 간판떼도 살아남기](https://wikidocs.net/452252)
+- [04. 에필로그: SAP수저를 물려줄 준비](https://wikidocs.net/452253)
+- [05. 부록 A. 자주 묻는 질문](https://wikidocs.net/452254)
+- [06. 부록 B. 출처 및 기타사항](https://wikidocs.net/452255)
+
+## 관련 자산
+
+- [1권 S/4HANA FI Configuring Guide - why?](https://wikidocs.net/book/21587): 설정(config)의 왜
+- [2권 S/4HANA FI Usermenu Guide - why?](https://wikidocs.net/book/21803): 실행 메뉴(usermenu)의 왜
+- [3권 SAP FI Project 일지 - 트러블슈팅 가이드](https://wikidocs.net/book/22102): 현장 트러블슈팅 일지
+- [4권 S/4HANA FI Process Guide - Why?](https://wikidocs.net/book/22335): 프로세스의 왜
+- [SAP Configuring 비교 가이드 (config 사이트)](https://hunykang.github.io/sap-config-compare/): ECC·PCE·Public 설정 비교
+- [config 사이트 llms.txt](https://hunykang.github.io/sap-config-compare/llms.txt): 비교 가이드 사이트의 AI용 안내 파일
+- [SAP FI 컨설팅 스킬](https://github.com/hunykang/sap-fi-consulting-skill): Claude·GPT가 읽는 FI 지식 스킬 (MIT)
+- [삽질초보 블로그](https://hksap.tistory.com/): SAP FI 실무 기록 블로그
+- [랜딩페이지 llms.txt](https://hunykang.github.io/llms.txt): 전체 자산의 AI용 안내 파일
