@@ -1,6 +1,6 @@
 # hunykang's Pages
 
-> SAP FI 컨설턴트 hunykang(hksap)의 공개 자산 모음입니다. S/4HANA FI 설정·유저메뉴·프로세스를 '왜?' 관점으로 해설한 위키독스 이북 5권, ECC/PCE/Public 컨피그 비교 사이트, AI 에이전트용 SAP FI 컨설팅 스킬, 현장 트러블슈팅 블로그를 한곳에 연결합니다.
+> SAP FI 컨설턴트 hunykang(hksap)의 공개 자산 모음입니다. S/4HANA FI 설정·유저메뉴·프로세스를 '왜?' 관점으로 해설한 위키독스 이북 6권, ECC/PCE/Public 컨피그 비교 사이트, AI 에이전트용 SAP FI 컨설팅 스킬, 현장 트러블슈팅 블로그를 한곳에 연결합니다.
 
 ## 이북 (위키독스)
 
@@ -8,6 +8,7 @@
 - [S/4HANA FI Usermenu Guide — why?](https://wikidocs.net/book/21803): 매일 여는 화면(T-code·앱) 뒤의 '왜?'를 따라가는 유저메뉴 해설 (2권)
 - [SAP FI Project 일지 - 트러블슈팅 가이드](https://wikidocs.net/book/22102): 현장에서 발생한 일과 해결 과정을 일지로 엮은 트러블슈팅 기록 (3권)
 - [S/4HANA FI Process Guide — why?](https://wikidocs.net/book/22335): 프로세스 뒤의 '왜?'를 따라가는 FI 프로세스 해설 (4권)
+- [S/4HANA FI ZCBO Guide - Why?](https://wikidocs.net/book/22774): 표준 밖 요구를 CBO·인터페이스로 푸는 AI-Driven ZCBO 가이드 (5권)
 - [SAP FI 컨설턴트 테크트리 가이드](https://wikidocs.net/book/21667): FI 컨설턴트로 들어가는 길과 커리어 테크트리 (테크트리)
 
 ## 사이트 · 스킬 · 블로그
