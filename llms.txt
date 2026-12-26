@@ -11,6 +11,15 @@
 - [S/4HANA FI ZCBO Guide - Why?](https://wikidocs.net/book/22774): 표준 밖 요구를 CBO·인터페이스로 푸는 AI-Driven ZCBO 가이드 (5권)
 - [SAP FI 컨설턴트 테크트리 가이드](https://wikidocs.net/book/21667): FI 컨설턴트로 들어가는 길과 커리어 테크트리 (테크트리)
 
+## 책별 AI 안내 (llms.txt)
+
+- [1권 Configuring Guide llms.txt](https://hunykang.github.io/llms/book1.txt): 1권 목차·절 딥링크
+- [2권 Usermenu Guide llms.txt](https://hunykang.github.io/llms/book2.txt): 2권 목차·절 딥링크
+- [3권 Project 일지 llms.txt](https://hunykang.github.io/llms/book3.txt): 3권 목차·절 딥링크
+- [4권 Process Guide llms.txt](https://hunykang.github.io/llms/book4.txt): 4권 목차·절 딥링크
+- [5권 ZCBO Guide llms.txt](https://hunykang.github.io/llms/book5.txt): 5권 목차·절 딥링크
+- [테크트리 llms.txt](https://hunykang.github.io/llms/techtree.txt): 테크트리 목차·절 딥링크
+
 ## 사이트 · 스킬 · 블로그
 
 - [SAP Configuring 비교 가이드](https://hunykang.github.io/sap-config-compare/): ECC · S/4HANA PCE · Public Cloud 컨피그 항목 비교
