@@ -1,0 +1,153 @@
+# S/4HANA FI Configuring Guide - why?
+
+> SAP FI 컨설턴트와 FI 주니어 컨설턴트, S/4HANA 전환을 준비하는 현업 담당자를 위한 설정(config)의 왜를 다루는 실무 가이드. 조직구조·G/L·AP·AR·은행·자산회계·세금·결산 설정 항목을 ECC·PCE·Public 비교로 정리한다. 핵심 키워드: S/4HANA FI 설정, 컨피그, SPRO, CBC(Central Business Configuration) (SAP FI configuration, S/4HANA migration).
+
+- 위키독스 책: https://wikidocs.net/book/21587
+
+## 목차
+
+- [00-01. 이 책을 쓰는 이유](https://wikidocs.net/book/21587)
+- [00-02. 이 책의 사용법](https://wikidocs.net/book/21587)
+- [00-03. 용어 약속](https://wikidocs.net/book/21587)
+- [01-01. 회사 정의](https://wikidocs.net/448978)
+- [01-02. 회사코드 정의/복사/삭제](https://wikidocs.net/448979)
+- [01-03. 회사에 회사코드 지정](https://wikidocs.net/448980)
+- [01-04. 사업영역 정의](https://wikidocs.net/448981)
+- [01-05. 기능영역 정의](https://wikidocs.net/448982)
+- [01-06. 재무관리영역 유지보수](https://wikidocs.net/448983)
+- [01-07. 재무관리영역에 회사코드 지정](https://wikidocs.net/448984)
+- [01-08. 신용관리영역에 회사코드 지정](https://wikidocs.net/448985)
+- [02-01. 필드 상태 변형 정의](https://wikidocs.net/448986)
+- [02-02. 회사코드를 필드상태변형에 지정](https://wikidocs.net/448987)
+- [02-03. 원장 정의](https://wikidocs.net/448988)
+- [02-04. 원장그룹 정의](https://wikidocs.net/448989)
+- [02-05. 회계기준 정의 및 원장그룹 지정](https://wikidocs.net/448990)
+- [02-06. 회계연도변형 유지보수](https://wikidocs.net/448991)
+- [02-07. 회사코드를 회계연도변형에 지정](https://wikidocs.net/448992)
+- [02-08. 개시 전기기간 변형 정의](https://wikidocs.net/448993)
+- [02-09. 전기기간 개시 및 마감](https://wikidocs.net/448994)
+- [02-10. 전표유형 정의](https://wikidocs.net/448995)
+- [02-11. 전표 번호범위 정의](https://wikidocs.net/448996)
+- [02-12. 전기키 정의](https://wikidocs.net/448997)
+- [02-13. 종업원 허용한도그룹 정의](https://wikidocs.net/448998)
+- [02-14. 회사코드 광역매개변수](https://wikidocs.net/448999)
+- [02-15. 전표변경규칙](https://wikidocs.net/449000)
+- [02-16. 계정과목표 정의](https://wikidocs.net/449001)
+- [02-17. 회사코드를 계정과목표에 지정](https://wikidocs.net/449002)
+- [02-18. G/L 계정그룹 정의](https://wikidocs.net/449003)
+- [02-19. 이익잉여금계정 정의](https://wikidocs.net/449004)
+- [02-20. 재무제표버전 정의](https://wikidocs.net/449005)
+- [02-21. 전표분할 설정](https://wikidocs.net/449006)
+- [02-22. 회계전표 유효성 확인](https://wikidocs.net/449007)
+- [02-23. 회계전표 대체](https://wikidocs.net/449008)
+- [02-24. 자동반제 준비](https://wikidocs.net/449009)
+- [02-25. 음의전기 허용](https://wikidocs.net/449010)
+- [02-26. 역분개사유 정의](https://wikidocs.net/449011)
+- [02-27. 환율차이 계정 정의](https://wikidocs.net/449012)
+- [02-28. 통화·환율 기본 설정](https://wikidocs.net/450606)
+- [02-29. 수량 단위 정의](https://wikidocs.net/450609)
+- [03-01. BP 역할 활성화/정의](https://wikidocs.net/449013)
+- [03-02. BP 번호범위 및 그룹핑](https://wikidocs.net/449014)
+- [03-03. CVI 통합 설정 (BP↔고객/공급처)](https://wikidocs.net/449015)
+- [03-04. 공급처 계정그룹/화면레이아웃](https://wikidocs.net/449016)
+- [03-05. 공급처 번호범위](https://wikidocs.net/449017)
+- [03-06. 지급조건 유지보수](https://wikidocs.net/449018)
+- [03-07. House Bank 정의](https://wikidocs.net/449019)
+- [03-08. 국가별 지급방법 설정](https://wikidocs.net/449020)
+- [03-09. 회사코드별 지급방법 설정](https://wikidocs.net/449021)
+- [03-10. 자동지급 은행결정](https://wikidocs.net/449022)
+- [03-11. 지급보류사유 정의](https://wikidocs.net/449023)
+- [03-12. 공급처 대체조정계정](https://wikidocs.net/449024)
+- [04-01. 고객 계정그룹/화면레이아웃](https://wikidocs.net/449025)
+- [04-02. 고객 번호범위](https://wikidocs.net/449026)
+- [04-03. 이자계산](https://wikidocs.net/449027)
+- [04-04. 독촉 절차](https://wikidocs.net/449028)
+- [04-05. 신용관리](https://wikidocs.net/449029)
+- [04-06. 고객 대체조정계정](https://wikidocs.net/449030)
+- [04-07. 사유코드 정의](https://wikidocs.net/449031)
+- [04-08. 현금할인/지급차이 처리](https://wikidocs.net/449032)
+- [04-09. 초과/미달지급 처리](https://wikidocs.net/449033)
+- [05-01. 은행마스터 정의](https://wikidocs.net/449035)
+- [05-02. 은행계좌 G/L 구조](https://wikidocs.net/449036)
+- [05-03. 수표번호 및 무효사유](https://wikidocs.net/449037)
+- [06-01. 참조감가상각표 복사](https://wikidocs.net/449038)
+- [06-02. 감가상각표를 회사코드에 지정](https://wikidocs.net/449039)
+- [06-03. 감가상각영역 정의](https://wikidocs.net/449040)
+- [06-04. 자산클래스 정의](https://wikidocs.net/449041)
+- [06-05. 자산 계정결정](https://wikidocs.net/449042)
+- [06-06. 자산 번호범위](https://wikidocs.net/449043)
+- [06-07. 감가상각키](https://wikidocs.net/449044)
+- [06-08. 자산 거래유형 정의](https://wikidocs.net/449045)
+- [06-09. 자산 연마감/이월 (AJAB)](https://wikidocs.net/449046)
+- [06-10. 자산 정산프로파일 정의](https://wikidocs.net/449047)
+- [06-11. AuC 정산 (건설가계정 → 자산)](https://wikidocs.net/449239)
+- [07-01. 세금코드 정의](https://wikidocs.net/449048)
+- [07-02. 세금계정 정의](https://wikidocs.net/449049)
+- [07-03. 계산절차 점검 및 국가 지정](https://wikidocs.net/449050)
+- [07-04. 비과세거래 세금코드](https://wikidocs.net/449051)
+- [07-05. 원천세유형/코드 정의](https://wikidocs.net/449052)
+- [07-06. 섹션코드/사업장 정의](https://wikidocs.net/449053)
+- [07-07. 지급 원천세 계정 정의](https://wikidocs.net/449054)
+
+### CO 조직
+
+- [08-01. 관리영역 정의](https://wikidocs.net/449055)
+- [08-02. 회사코드를 관리영역에 지정](https://wikidocs.net/449056)
+- [08-03. 원가요소 범주 (G/L계정 통합)](https://wikidocs.net/449057)
+- [08-04. CO 버전 유지보수](https://wikidocs.net/449241)
+- [08-05. OKB9 자동계정결정 (CO 오브젝트)](https://wikidocs.net/449242)
+
+### CCA (코스트센터 회계)
+
+- [08-06. 코스트센터/표준계층](https://wikidocs.net/449243)
+- [08-07. 활동유형](https://wikidocs.net/449244)
+- [08-08. 내부오더 유형](https://wikidocs.net/449245)
+- [08-09. 정산 프로파일/배분구조](https://wikidocs.net/449246)
+- [08-10. 배부/분배 사이클 정의](https://wikidocs.net/449247)
+- [08-11. 통계지표 정의](https://wikidocs.net/449248)
+- [08-12. 정기 재전기](https://wikidocs.net/449249)
+- [08-13. 내부오더 예산관리](https://wikidocs.net/449250)
+
+### PCA (손익센터 회계)
+
+- [08-14. 손익센터 정의](https://wikidocs.net/449251)
+
+### COPC (제품원가 관리)
+
+- [08-15. 자재원장 활성화/실제원가계산](https://wikidocs.net/449252)
+- [08-16. 원가계산 변형](https://wikidocs.net/449253)
+
+### COPA (수익성 분석)
+
+- [08-17. 경영단위 정의](https://wikidocs.net/449254)
+- [08-18. 마진분석 (계정기반 수익성분석)](https://wikidocs.net/449255)
+- [08-19. SD 조건유형 → CO-PA 값필드 매핑: Costing-based와 Margin Analysis](https://wikidocs.net/449073)
+- [09-01. 결산콕핏](https://wikidocs.net/449077)
+- [09-02. 외화평가](https://wikidocs.net/449078)
+- [09-03. 잔액이월](https://wikidocs.net/449079)
+- [09-04. 발생엔진 (Accrual Engine)](https://wikidocs.net/449080)
+- [09-06. 정기/반복전표](https://wikidocs.net/449082)
+- [10-01. MM-FI 자동계정결정 (OBYC)](https://wikidocs.net/449085)
+- [10-02. 플랜트를 회사코드에 지정](https://wikidocs.net/449086)
+- [10-03. 자재원장 활성화](https://wikidocs.net/449087)
+- [10-04. SD 수익계정결정 (VKOA)](https://wikidocs.net/449088)
+- [10-07. 자산구매오더 계정지정범주](https://wikidocs.net/449091)
+- [10-08. SD 인도·청구와 FI 전기 연계](https://wikidocs.net/449092)
+- [10-09. GR/IR 반제 수정계정](https://wikidocs.net/449093)
+- [10-10. 회사간 전기 자동계정결정](https://wikidocs.net/449094)
+
+### 부록
+
+- [99-01. 출처 — 서지(참고문헌)를 확인할 수 없는 참고자료](https://wikidocs.net/book/21587)
+
+## 관련 자산
+
+- [2권 S/4HANA FI Usermenu Guide - why?](https://wikidocs.net/book/21803): 실행 메뉴(usermenu)의 왜
+- [3권 SAP FI Project 일지 - 트러블슈팅 가이드](https://wikidocs.net/book/22102): 현장 트러블슈팅 일지
+- [4권 S/4HANA FI Process Guide - Why?](https://wikidocs.net/book/22335): 프로세스의 왜
+- [테크트리 SAP FI 컨설턴트 테크트리 가이드](https://wikidocs.net/book/21667): FI 컨설턴트 진입 지도
+- [SAP Configuring 비교 가이드 (config 사이트)](https://hunykang.github.io/sap-config-compare/): ECC·PCE·Public 설정 비교
+- [config 사이트 llms.txt](https://hunykang.github.io/sap-config-compare/llms.txt): 비교 가이드 사이트의 AI용 안내 파일
+- [SAP FI 컨설팅 스킬](https://github.com/hunykang/sap-fi-consulting-skill): Claude·GPT가 읽는 FI 지식 스킬 (MIT)
+- [삽질초보 블로그](https://hksap.tistory.com/): SAP FI 실무 기록 블로그
+- [랜딩페이지 llms.txt](https://hunykang.github.io/llms.txt): 전체 자산의 AI용 안내 파일
