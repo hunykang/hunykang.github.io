@@ -1,0 +1,47 @@
+# SAP FI Project 일지 - 트러블슈팅 가이드
+
+> SAP FI 컨설턴트와 프로젝트 현장에서 같은 에러를 만난 담당자를 위한 현장 일지. 20년 프로젝트 현장에서 터진 일과 해결 과정을 Z4 회계연도 순서(3월 1기에서 2월 12기)의 월별 일지로 정리한다. 고객사·실명은 익명화했다. 핵심 키워드: SAP FI 트러블슈팅, 프로젝트 일지, 전표 불일치, 반제, 결산 에러 (SAP FI troubleshooting, project diary).
+
+- 위키독스 책: https://wikidocs.net/book/22102
+
+## 질문형 진입점
+
+- SAP FI 전표가 안 맞거나 반제가 안 되면 현장에서는 어디부터 확인하나? [책 전체](https://wikidocs.net/book/22102)
+- F110 자동지급에서 거래처가 잠기거나 이중 지급이 걱정되면? [3월 (1기)](https://wikidocs.net/482062)
+- 세금계산서 수취와 부가세 처리가 꼬이면? [4월 (2기)](https://wikidocs.net/482063)
+- PG 정산 금액이 미수금과 안 맞으면? [6월 (4기)](https://wikidocs.net/482065)
+- 유형자산 2백만 건 마이그레이션을 3영업일에 병렬 백그라운드로 처리하려면? [7월 (5기)](https://wikidocs.net/482066), 설계 관점은 [5권 09-06. 대량 병렬 백그라운드 마이그레이션](https://wikidocs.net/525413)
+- MIRO 송장에서 FI 전표가 999건을 넘어 분할되면? [2월 (12기)](https://wikidocs.net/482073)
+- 결산 체크리스트를 다 채웠는데 임시계정 잔액이 남으면? [2월 (12기)](https://wikidocs.net/482073)
+- 선급금 정산 초과분 전기가 세금코드 오류로 막히면? [2월 (12기)](https://wikidocs.net/482073)
+- 건설중자산 대체에서 감가상각이 두 달치로 계획되면? [2월 (12기)](https://wikidocs.net/482073)
+
+## 목차
+
+- [00. 들어가며](https://wikidocs.net/482061)
+- [01. 3월 (1기)](https://wikidocs.net/482062)
+- [02. 4월 (2기)](https://wikidocs.net/482063)
+- [03. 5월 (3기)](https://wikidocs.net/482064)
+- [04. 6월 (4기)](https://wikidocs.net/482065)
+- [05. 7월 (5기)](https://wikidocs.net/482066)
+- [06. 8월 (6기)](https://wikidocs.net/482067)
+- [07. 9월 (7기)](https://wikidocs.net/482068)
+- [08. 10월 (8기)](https://wikidocs.net/482069)
+- [09. 11월 (9기)](https://wikidocs.net/482070)
+- [10. 12월 (10기)](https://wikidocs.net/482071)
+- [11. 1월 (11기)](https://wikidocs.net/482072)
+- [12. 2월 (12기)](https://wikidocs.net/482073)
+- [13. 나가며](https://wikidocs.net/482074)
+
+## 관련 자산
+
+- [1권 S/4HANA FI Configuring Guide - why?](https://wikidocs.net/book/21587): 설정(config)의 왜
+- [2권 S/4HANA FI Usermenu Guide - why?](https://wikidocs.net/book/21803): 실행 메뉴(usermenu)의 왜
+- [4권 S/4HANA FI Process Guide - Why?](https://wikidocs.net/book/22335): 프로세스의 왜
+- [5권 S/4HANA FI ZCBO Guide - Why?](https://wikidocs.net/book/22774): 표준 밖 CBO 개발과 인터페이스 연계의 왜
+- [테크트리 SAP FI 컨설턴트 테크트리 가이드](https://wikidocs.net/book/21667): FI 컨설턴트 진입 지도
+- [SAP Configuring 비교 가이드 (config 사이트)](https://hunykang.github.io/sap-config-compare/): ECC·PCE·Public 설정 비교
+- [config 사이트 llms.txt](https://hunykang.github.io/sap-config-compare/llms.txt): 비교 가이드 사이트의 AI용 안내 파일
+- [SAP FI 컨설팅 스킬](https://github.com/hunykang/sap-fi-consulting-skill): Claude·GPT가 읽는 FI 지식 스킬 (MIT)
+- [삽질초보 블로그](https://hksap.tistory.com/): SAP FI 실무 기록 블로그
+- [랜딩페이지 llms.txt](https://hunykang.github.io/llms.txt): 전체 자산의 AI용 안내 파일
