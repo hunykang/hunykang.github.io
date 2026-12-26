@@ -1,0 +1,109 @@
+# S/4HANA FI Process Guide - Why?
+
+> SAP FI 컨설턴트와 프로세스 흐름을 설계·검토하는 현업 담당자를 위한 프로세스의 왜를 다루는 실무 가이드. P2P·O2C·CO·R2R·A2R·TR·TAX 9장 흐름에서 FI 전표가 발생하는 지점과 결산·보고를 Q&A로 정리한다. 핵심 키워드: S/4HANA FI 프로세스, P2P, O2C, R2R, 전표 흐름, 결산 (SAP FI process, Procure to Pay, Order to Cash, Record to Report).
+
+- 위키독스 책: https://wikidocs.net/book/22335
+
+## 목차
+
+- [00-01. 쓰는 이유 — 변하는 것과 변하지 않는 것](https://wikidocs.net/499838)
+- [00-02. 사용법](https://wikidocs.net/499839)
+- [00-03. 용어 약속](https://wikidocs.net/499840)
+
+### 기초·계획 — 업무들의 가이드라인 (harness)
+
+- [01-01. 조직·기준정보](https://wikidocs.net/499841)
+- [01-02. 마스터 관리](https://wikidocs.net/499842)
+- [01-03. S&OP·수요·공급 계획](https://wikidocs.net/499843)
+
+### P2P — 구매부터 지급까지
+
+- [02-01. 구매요청·발주 - P2P](https://wikidocs.net/499844)
+- [02-02. 입고](https://wikidocs.net/499845)
+- [02-03. 송장 검증](https://wikidocs.net/499846)
+- [02-04. 선금요청·선급금](https://wikidocs.net/499847)
+- [02-05. 지급](https://wikidocs.net/499848)
+- [02-06. 생산입고·재고평가](https://wikidocs.net/499849)
+- [02-07. 외주임가공](https://wikidocs.net/499850)
+- [02-08. 재고실사](https://wikidocs.net/499851)
+- [02-09. 재고 이전](https://wikidocs.net/499852)
+- [02-10. 수입](https://wikidocs.net/499853)
+- [02-11. 임차보증금](https://wikidocs.net/499854)
+
+### O2C — 주문부터 수금까지
+
+- [03-01. 판매오더 - O2C](https://wikidocs.net/499855)
+- [03-02. 출고](https://wikidocs.net/499856)
+- [03-03. 대금청구·세금계산서](https://wikidocs.net/499857)
+- [03-04. 이벤트 기반 수익인식](https://wikidocs.net/499858)
+- [03-05. 선수금](https://wikidocs.net/499859)
+- [03-06. 이커머스 주문·정산](https://wikidocs.net/499860)
+- [03-07. 입금·반제](https://wikidocs.net/499861)
+- [03-08. 수출](https://wikidocs.net/499862)
+- [03-09. 반품·클레임 지급](https://wikidocs.net/499863)
+
+### CO — 원가회계에서 관리회계까지
+
+- [04-01. 코스트센터·원가요소](https://wikidocs.net/499864)
+- [04-02. 사업계획·손익계획](https://wikidocs.net/499865)
+- [04-03. 예산관리](https://wikidocs.net/499866)
+- [04-04. 제조원가결산](https://wikidocs.net/499867)
+- [04-05. 이벤트 기반 재공계산](https://wikidocs.net/499868)
+- [04-06. 부서별 비용 배부](https://wikidocs.net/499869)
+- [04-07. 내부오더 정산](https://wikidocs.net/499870)
+- [04-08. 제조원가 리포트](https://wikidocs.net/499871)
+- [04-09. 관리손익](https://wikidocs.net/499872)
+
+### R2R 분개관리 — 비용전표부터 외부I/F 전표까지
+
+- [05-01. 계정체계·전표기준](https://wikidocs.net/499873)
+- [05-02. 일반전표·경비 처리](https://wikidocs.net/499874)
+- [05-03. I/F 전표 수신·검증](https://wikidocs.net/499875)
+- [05-04. 전표 승인](https://wikidocs.net/499876)
+
+### R2R 결산관리 — 평가에서 리포팅까지
+
+- [06-01. 월결산](https://wikidocs.net/499877)
+- [06-02. WIP 재평가](https://wikidocs.net/499878)
+- [06-03. 자재원장 결산](https://wikidocs.net/499879)
+- [06-04. 차기이월·유동성대체](https://wikidocs.net/499880)
+- [06-05. 연결회계](https://wikidocs.net/499881)
+- [06-06. 국고보조금 WBS 정산](https://wikidocs.net/499882)
+- [06-07. 인건비·퇴직급여](https://wikidocs.net/499883)
+- [06-08. 재무제표](https://wikidocs.net/499884)
+
+### A2R — 취득에서 처분까지
+
+- [07-01. 투자승인·프로젝트 생성](https://wikidocs.net/499885)
+- [07-02. 자산 취득](https://wikidocs.net/499886)
+- [07-03. 건설중자산 정산](https://wikidocs.net/499887)
+- [07-04. 감가상각](https://wikidocs.net/499888)
+- [07-05. 자산이동](https://wikidocs.net/499889)
+- [07-06. 자산 매각](https://wikidocs.net/499890)
+- [07-07. 자산 폐기](https://wikidocs.net/499891)
+- [07-08. 자산 실사](https://wikidocs.net/499892)
+
+### TR 자금 — 자금계획에서 입출금까지
+
+- [08-01. 자금계획·유동성](https://wikidocs.net/499893)
+- [08-02. 어음·입출금 관리](https://wikidocs.net/499894)
+- [08-03. 차입·금융상품](https://wikidocs.net/499895)
+- [08-04. 유가증권·투자자산](https://wikidocs.net/499896)
+- [08-05. 카드수금](https://wikidocs.net/499897)
+
+### TAX 세무 — 집계에서 신고까지
+
+- [09-01. 세무신고](https://wikidocs.net/499898)
+- [99-01. 출처 — 서지(참고문헌)를 확인할 수 없는 참고자료](https://wikidocs.net/499899)
+
+## 관련 자산
+
+- [1권 S/4HANA FI Configuring Guide - why?](https://wikidocs.net/book/21587): 설정(config)의 왜
+- [2권 S/4HANA FI Usermenu Guide - why?](https://wikidocs.net/book/21803): 실행 메뉴(usermenu)의 왜
+- [3권 SAP FI Project 일지 - 트러블슈팅 가이드](https://wikidocs.net/book/22102): 현장 트러블슈팅 일지
+- [테크트리 SAP FI 컨설턴트 테크트리 가이드](https://wikidocs.net/book/21667): FI 컨설턴트 진입 지도
+- [SAP Configuring 비교 가이드 (config 사이트)](https://hunykang.github.io/sap-config-compare/): ECC·PCE·Public 설정 비교
+- [config 사이트 llms.txt](https://hunykang.github.io/sap-config-compare/llms.txt): 비교 가이드 사이트의 AI용 안내 파일
+- [SAP FI 컨설팅 스킬](https://github.com/hunykang/sap-fi-consulting-skill): Claude·GPT가 읽는 FI 지식 스킬 (MIT)
+- [삽질초보 블로그](https://hksap.tistory.com/): SAP FI 실무 기록 블로그
+- [랜딩페이지 llms.txt](https://hunykang.github.io/llms.txt): 전체 자산의 AI용 안내 파일
