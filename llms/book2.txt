@@ -1,0 +1,396 @@
+# S/4HANA FI Usermenu Guide - why?
+
+> SAP FI 컨설턴트와 실행 메뉴를 매일 여는 현업 담당자를 위한 유저메뉴(usermenu)의 왜를 다루는 실무 가이드. T-Code·Fiori 앱 단위로 전표·반제·결산·조회 화면의 목적과 PCE·Public 차이를 정리한다. 핵심 키워드: S/4HANA FI 실행 메뉴, 유저메뉴, T-Code, Fiori 앱 (SAP FI user menu, transaction code, Fiori app).
+
+- 위키독스 책: https://wikidocs.net/book/21803
+
+## 목차
+
+- [00-01. 이 책을 쓰는 이유](https://wikidocs.net/book/21803)
+- [00-02. 이 책의 사용법](https://wikidocs.net/book/21803)
+- [00-03. 용어 약속](https://wikidocs.net/book/21803)
+
+### 01부. 마스터데이터 — 모든 거래의 출발점
+
+
+### Master Data > GL
+
+- [01-01. FS00 — G/L 계정 마스터](https://wikidocs.net/458827)
+
+### Master Data > Customer
+
+- [01-02. FD01 — 고객 마스터 (회계)](https://wikidocs.net/458828)
+- [01-03. FD05 — 고객 마스터 차단/삭제](https://wikidocs.net/458829)
+- [01-04. FD33 — 고객 신용관리 조회](https://wikidocs.net/458830)
+- [01-05. F.31 — 여신관리 개요](https://wikidocs.net/458831)
+- [01-06. FDK43 — 여신관리 마스터 목록](https://wikidocs.net/458832)
+- [01-07. XD01 — 고객 마스터 (중앙)](https://wikidocs.net/458833)
+- [01-08. XD05 — 고객 마스터 차단/삭제 (중앙)](https://wikidocs.net/458834)
+- [01-09. 고객 마스터 리포트 — 목록과 변경 이력](https://wikidocs.net/458835)
+
+### Master Data > Vendor (Supplier)
+
+- [01-10. FK01 — 공급업체 마스터 (회계)](https://wikidocs.net/458836)
+- [01-11. FK05 — 공급업체 마스터 차단/삭제](https://wikidocs.net/458837)
+- [01-12. FK09 — 공급업체 확정 목록 (회계)](https://wikidocs.net/458838)
+- [01-13. XK01 — 공급업체 마스터 (중앙)](https://wikidocs.net/458839)
+- [01-14. XK05 — 공급업체 마스터 차단/삭제 (중앙)](https://wikidocs.net/458840)
+- [01-15. MASS — 마스터 일괄변경](https://wikidocs.net/458841)
+- [01-16. S_ALR_87012086 — 공급업체 목록](https://wikidocs.net/458842)
+
+### Master Data > Asset (Fixed Asset)
+
+- [01-17. AS01 — 고정자산 마스터](https://wikidocs.net/458843)
+- [01-18. AS05 — 고정자산 차단/삭제](https://wikidocs.net/458844)
+- [01-19. AW01N — 자산 탐색기](https://wikidocs.net/458845)
+
+### Master Data > Bank
+
+- [01-20. FI01 — 은행 마스터](https://wikidocs.net/458846)
+- [01-21. FI12 — 자사 은행·은행계좌 변경](https://wikidocs.net/458847)
+- [01-22. FI04 — 은행 변경내역/삭제](https://wikidocs.net/458848)
+
+### Master Data > FX·공통
+
+- [01-23. OB08 — 환율 입력](https://wikidocs.net/458849)
+- [01-24. FB00 — 편집 옵션](https://wikidocs.net/458850)
+
+### 02부. 총계정원장 — 전표와 조회
+
+
+### 전표 입력과 변경
+
+- [02-01. F-02 — G/L 전표 입력](https://wikidocs.net/458851)
+- [02-02. FBV0 — 임시전표 전기](https://wikidocs.net/458852)
+- [02-03. FB01 — 전표 전기/변경/조회](https://wikidocs.net/458853)
+- [02-04. FB09 — 개별항목 변경](https://wikidocs.net/458854)
+
+### 역분개와 반제
+
+- [02-05. FB08 — 전표 역분개](https://wikidocs.net/458855)
+- [02-06. FBRA — 반제항목 재설정](https://wikidocs.net/458856)
+- [02-07. F-04 — G/L 미결항목 반제하여 전기](https://wikidocs.net/458857)
+
+### 잔액과 항목 조회
+
+- [02-08. FS10N — G/L 계정 잔액 조회](https://wikidocs.net/458858)
+- [02-09. FAGLB03 — 계정 잔액 조회 (IFRS원장)](https://wikidocs.net/458859)
+- [02-10. FBL3N — G/L 개별항목 조회](https://wikidocs.net/458860)
+- [02-11. FAGLL03 — 항목 조회/변경(신규)](https://wikidocs.net/458861)
+
+### 리포트
+
+- [02-12. GL 리포트 — 시산표·계정 잔액·개별항목·전표 저널](https://wikidocs.net/458862)
+
+### 03부. 매출채권 — 고객 전표와 반제
+
+
+### 전표
+
+- [03-01. F-22 — 매출송장 생성](https://wikidocs.net/458863)
+
+### 반제
+
+- [03-02. F-30 — 반제하여 대체](https://wikidocs.net/458864)
+
+### 조회
+
+- [03-03. FD10N — 잔액조회](https://wikidocs.net/458865)
+- [03-04. FBL5N — 개별항목조회](https://wikidocs.net/458866)
+
+### 리포트
+
+- [03-05. S_ALR_87012172 — 고객 항목 리포트](https://wikidocs.net/458867)
+
+### 04부. 매입채무 — 공급업체 전표와 반제
+
+
+### 전표
+
+- [04-01. F-43 — 매입송장 생성](https://wikidocs.net/458868)
+
+### 반제
+
+- [04-02. F-51 — 반제하여 전기](https://wikidocs.net/458869)
+
+### 조회
+
+- [04-03. FK10N — 구매처 잔액 조회](https://wikidocs.net/458870)
+- [04-04. FBL1N — 개별항목조회](https://wikidocs.net/458871)
+
+### 리포트
+
+- [04-05. S_ALR_87012082 — 공급업체 항목 리포트](https://wikidocs.net/458872)
+
+### 05부. 자산회계 — 취득부터 처분까지
+
+
+### 취득과 자본화
+
+- [05-01. F-90 — 취득-공급업체 포함](https://wikidocs.net/458873)
+- [05-02. AIAB — 건설중인자산자본화-배부](https://wikidocs.net/458874)
+- [05-03. AIBU — 정산](https://wikidocs.net/458875)
+
+### 이체와 재평가
+
+- [05-04. ABUMN — 전송-회사 코드 내 이체](https://wikidocs.net/458876)
+- [05-05. ABAW — 자산 재평가](https://wikidocs.net/458877)
+
+### 처분
+
+- [05-06. ABAVN — 스크래핑으로 인한 자산 처분](https://wikidocs.net/458878)
+- [05-07. ABAON — 자산 매각 (비통합)](https://wikidocs.net/458879)
+- [05-08. F-92 — 처분-고객 포함](https://wikidocs.net/458880)
+
+### 역분개
+
+- [05-09. AB08 — 역분개-기타 자산 전표](https://wikidocs.net/458881)
+- [05-10. AIST — 역분개-건설 중 자산 자본화](https://wikidocs.net/458882)
+
+### 조회
+
+- [05-11. AR01 — 자산 워크리스트](https://wikidocs.net/458883)
+
+### 리포트
+
+- [05-12. 자산 리포트 — 감가상각과 자산 잔액](https://wikidocs.net/458884)
+
+### 06부. 세금과 자금 — Tax·Treasury
+
+
+### 세금
+
+- [06-01. FB41 — 세금 지급 전기](https://wikidocs.net/458885)
+
+### 입금과 지급
+
+- [06-02. F-28 — 입금](https://wikidocs.net/458886)
+- [06-03. F-53 — 지급-전기](https://wikidocs.net/458887)
+- [06-04. F110 — 자동지급](https://wikidocs.net/458888)
+
+### 어음
+
+- [06-05. F-40 — 어음 지급](https://wikidocs.net/458889)
+- [06-06. FBWD — 지급 어음 만기처리](https://wikidocs.net/458890)
+
+### 자금 계획
+
+- [06-07. FF7B — 유동성 예측](https://wikidocs.net/458891)
+
+### 07부. 결산 — 월마감과 연마감
+
+
+### 결산 통제
+
+- [07-01. CLOCOC — 결산 콕핏](https://wikidocs.net/458892)
+- [07-02. OB52 — 전기기간 개시·마감 통제](https://wikidocs.net/458893)
+
+### 반제와 GR/IR
+
+- [07-03. F.13 — 자동반제](https://wikidocs.net/458894)
+- [07-04. MB5S — GR/IR 잔액 목록](https://wikidocs.net/458895)
+- [07-05. F.19 — GR/IR 정리](https://wikidocs.net/458896)
+- [07-06. MR11 — GR/IR 정리](https://wikidocs.net/458897)
+
+### 평가와 발생
+
+- [07-07. FAGL_FCV — 외화 평가](https://wikidocs.net/458898)
+- [07-08. FBD1 — 반복 분개](https://wikidocs.net/458899)
+- [07-09. F.14 — 반복 분개 실행](https://wikidocs.net/458900)
+- [07-10. FBS1 — 발생/이연 전표](https://wikidocs.net/458901)
+- [07-11. ACACTREE01 — 발생 엔진](https://wikidocs.net/458902)
+
+### 감가상각과 자산 결산
+
+- [07-12. AFAB — 감가상각 실행](https://wikidocs.net/458903)
+- [07-13. AFAR — 감가상각 재계산](https://wikidocs.net/458904)
+- [07-14. AJRW — 자산 연말결산](https://wikidocs.net/458905)
+
+### 이월과 마감 점검
+
+- [07-15. FAGLGVTR — 잔액 차기 이월](https://wikidocs.net/458906)
+- [07-16. VF04 — 청구 예정 목록 유지보수](https://wikidocs.net/458907)
+- [07-17. VFX3 — 블록된 청구문서 목록](https://wikidocs.net/458908)
+
+### 배치와 잡
+
+- [07-18. SM35 — Batch 입력](https://wikidocs.net/458909)
+- [07-19. SM37 — 잡 선택 개요](https://wikidocs.net/458910)
+
+### 08부. 관리회계 — CO·PS는 FI와 만난다
+
+
+### CO 마스터
+
+- [08-01. KS01 — 코스트센터 마스터](https://wikidocs.net/458911)
+- [08-02. KS13 — 코스트센터 일괄조회](https://wikidocs.net/458912)
+- [08-03. KE51 — 손익센터 생성](https://wikidocs.net/458913)
+- [08-04. KA23 — 원가요소 일괄조회](https://wikidocs.net/458914)
+- [08-05. KK01 — 통계지표 마스터](https://wikidocs.net/458915)
+- [08-06. KK04 — 통계지표 일괄조회](https://wikidocs.net/458916)
+- [08-07. KL13 — 액티비티 유형 일괄조회](https://wikidocs.net/458917)
+- [08-08. KSH1 — 그룹 계층구조](https://wikidocs.net/458918)
+- [08-09. KAH1 — 원가요소 그룹](https://wikidocs.net/458919)
+
+### 계획과 입력
+
+- [08-10. KP27 — 액티비티 단가 계획](https://wikidocs.net/458920)
+- [08-11. KB31N — 통계지표 값](https://wikidocs.net/458921)
+- [08-12. KB11N — 원가·수익 재지정](https://wikidocs.net/458922)
+
+### 배부와 실제원가
+
+- [08-13. KSU1 — 배부 사이클](https://wikidocs.net/458923)
+- [08-14. KSU5 — 평가 배부 실행](https://wikidocs.net/458924)
+- [08-15. KSS2 — 분할](https://wikidocs.net/458925)
+- [08-16. KSII — 액티비티 실제 단가 계산](https://wikidocs.net/458926)
+- [08-17. KBK6 — 실제 액티비티 단가](https://wikidocs.net/458927)
+- [08-18. CKMLCP — 실제원가계산/자재원장](https://wikidocs.net/458928)
+- [08-19. CO43 — 간접비 계산](https://wikidocs.net/458929)
+
+### 제품 원가
+
+- [08-20. CK11N — 자재 원가 추정](https://wikidocs.net/458930)
+- [08-21. CK24 — 원가계산 릴리즈](https://wikidocs.net/458931)
+- [08-22. CK40N — 원가계산 실행](https://wikidocs.net/458932)
+- [08-23. MR22 — 자재 차대변 조정](https://wikidocs.net/458933)
+- [08-24. CKM3N — 자재가격 분석](https://wikidocs.net/458934)
+- [08-25. KKAO — 재공품 계산](https://wikidocs.net/458935)
+- [08-26. KKS1 — 차이 계산·정산](https://wikidocs.net/458936)
+
+### 조회와 리포트
+
+- [08-27. KOB1 — 오더 실제원가 라인아이템](https://wikidocs.net/458937)
+- [08-28. KKBC_ORD — 오더 원가 세부사항](https://wikidocs.net/458938)
+- [08-29. KSB1 — 코스트센터 실제 항목](https://wikidocs.net/458939)
+- [08-30. KSBT — 원가율 조회](https://wikidocs.net/458940)
+- [08-31. S_ALR_87013611 — 코스트센터 실제 리포트](https://wikidocs.net/458941)
+- [08-32. KE24 — 마진분석 항목 조회](https://wikidocs.net/458942)
+- [08-33. KE30 — 시장 세그먼트 실제](https://wikidocs.net/458943)
+
+### PS 프로젝트
+
+- [08-34. CJ20N — 프로젝트 빌더(WBS)](https://wikidocs.net/458944)
+- [08-35. CJR2 — WBS 원가 계획](https://wikidocs.net/458945)
+- [08-36. S_ALR_87013532 — 프로젝트 계획/실제](https://wikidocs.net/458946)
+
+### 09부. 자재와 구매 — P2P는 FI와 만난다
+
+
+### 계획과 현황
+
+- [09-01. MD04 — 재고/소요량 리스트](https://wikidocs.net/458947)
+
+### 자재와 구매
+
+- [09-02. MM01 — 자재 마스터](https://wikidocs.net/458948)
+- [09-03. ME21N — 구매 오더 생성](https://wikidocs.net/458949)
+
+### 자재 이동
+
+- [09-04. MIGO — 자재 이동](https://wikidocs.net/458950)
+- [09-05. MB11 — 원자재출고](https://wikidocs.net/458951)
+
+### 송장 검증
+
+- [09-06. MIRO — 송장 검증](https://wikidocs.net/458952)
+- [09-07. MIR5 — 송장 검증 리스트](https://wikidocs.net/458953)
+
+### 재고 조회
+
+- [09-08. MB51 — 자재문서 리스트](https://wikidocs.net/458954)
+- [09-09. MB52 — 창고 재고 리스트](https://wikidocs.net/458955)
+- [09-10. MB5B — 기간별 재고 조회](https://wikidocs.net/458956)
+- [09-11. MMBE — 재고 가용성 확인](https://wikidocs.net/458957)
+
+### 분석
+
+- [09-12. 자재 분석 — LIS 리포트](https://wikidocs.net/458958)
+
+### 기간 마감
+
+- [09-13. MMPV — 자재전기기간관리 (마감)](https://wikidocs.net/458959)
+- [09-14. MMRV — 자재전기기간관리 (전기 허용)](https://wikidocs.net/458960)
+
+### 10부. 생산 — PP는 FI와 만난다
+
+
+### 계획과 마스터
+
+- [10-01. MD61 — 계획독립소요량(PIR)](https://wikidocs.net/458961)
+- [10-02. CS01 — BOM](https://wikidocs.net/458962)
+- [10-03. CA01 — 작업순서 생성](https://wikidocs.net/458963)
+
+### 생산오더
+
+- [10-04. CO01 — 생산오더 생성](https://wikidocs.net/458964)
+- [10-05. CO03 — 생산 오더 조회](https://wikidocs.net/458965)
+- [10-06. CO11 — 생산실적](https://wikidocs.net/458966)
+- [10-07. CO13 — 생산 오더 확인 취소](https://wikidocs.net/458967)
+
+### 확인·오류·리포트
+
+- [10-08. MFBF — 반복 제조 확인](https://wikidocs.net/458968)
+- [10-09. COGI — 자재 이동 오류 재처리](https://wikidocs.net/458969)
+- [10-10. COOIS — 생산 실적 레포트](https://wikidocs.net/458970)
+
+### 11부. 영업 — O2C는 FI와 만난다
+
+
+### 오더와 납품
+
+- [11-01. VA01 — 판매 오더](https://wikidocs.net/458971)
+- [11-02. VL01N — 납품 생성](https://wikidocs.net/458972)
+- [11-03. VL10A — 납품 일괄 생성](https://wikidocs.net/458973)
+- [11-04. VL02N — 출고 전기](https://wikidocs.net/458974)
+
+### 청구
+
+- [11-05. VF01 — 청구 문서](https://wikidocs.net/458975)
+
+### 12부. 공통과 관리 — 리포트·권한·전송
+
+
+### 재무제표와 쿼리
+
+- [12-01. 재무제표 리포트 — 폼·재무상태표·재무제표](https://wikidocs.net/458976)
+- [12-02. SQVI — QuickViewer 조회](https://wikidocs.net/458977)
+- [12-03. SQ01 — SAP Query](https://wikidocs.net/458978)
+
+### 설정
+
+- [12-04. FBZP — 지급 프로그램 설정](https://wikidocs.net/458979)
+- [12-05. SIMG — IMG](https://wikidocs.net/458980)
+- [12-06. GGB4 — 대체/유효성 확인](https://wikidocs.net/458981)
+- [12-07. SU3 — 사용자 본인 데이터 유지보수](https://wikidocs.net/458982)
+
+### 권한과 세션 관리
+
+- [12-08. PFCG — 비즈니스 역할 생성/변경](https://wikidocs.net/458983)
+- [12-09. SE43 — 영역 메뉴 유지보수](https://wikidocs.net/458984)
+- [12-10. SM04 — 사용자 개요](https://wikidocs.net/458985)
+- [12-11. SM12 — 잠금 항목 관리](https://wikidocs.net/458986)
+- [12-12. SM51 — 서버·프로세스 관리](https://wikidocs.net/458987)
+- [12-13. SU53 — 권한 체크 평가](https://wikidocs.net/458988)
+
+### 전송과 개발
+
+- [12-14. SE09 — 전송 오거나이저](https://wikidocs.net/458989)
+- [12-15. STMS — 전송 관리 시스템](https://wikidocs.net/458990)
+- [12-16. SE80 — 오브젝트 네비게이터](https://wikidocs.net/458991)
+
+### 부록
+
+- [99-01. 출처 — 서지(참고문헌)를 확인할 수 없는 참고자료](https://wikidocs.net/book/21803)
+
+## 관련 자산
+
+- [1권 S/4HANA FI Configuring Guide - why?](https://wikidocs.net/book/21587): 설정(config)의 왜
+- [3권 SAP FI Project 일지 - 트러블슈팅 가이드](https://wikidocs.net/book/22102): 현장 트러블슈팅 일지
+- [4권 S/4HANA FI Process Guide - Why?](https://wikidocs.net/book/22335): 프로세스의 왜
+- [테크트리 SAP FI 컨설턴트 테크트리 가이드](https://wikidocs.net/book/21667): FI 컨설턴트 진입 지도
+- [SAP Configuring 비교 가이드 (config 사이트)](https://hunykang.github.io/sap-config-compare/): ECC·PCE·Public 설정 비교
+- [config 사이트 llms.txt](https://hunykang.github.io/sap-config-compare/llms.txt): 비교 가이드 사이트의 AI용 안내 파일
+- [SAP FI 컨설팅 스킬](https://github.com/hunykang/sap-fi-consulting-skill): Claude·GPT가 읽는 FI 지식 스킬 (MIT)
+- [삽질초보 블로그](https://hksap.tistory.com/): SAP FI 실무 기록 블로그
+- [랜딩페이지 llms.txt](https://hunykang.github.io/llms.txt): 전체 자산의 AI용 안내 파일
